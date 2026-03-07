@@ -1,0 +1,11 @@
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_presets.cfg
+*.godot
+*.tres
+*.import
+
+# Mono-specific ignores
+.mono/
