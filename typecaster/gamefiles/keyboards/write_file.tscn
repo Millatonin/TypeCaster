@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://dfbef2mdhu4jf"]
+
+[ext_resource type="Script" uid="uid://xjnq18n3nefk" path="res://gamefiles/keyboards/write_file.gd" id="1_x454j"]
+
+[node name="write_file" type="Control" unique_id=485899121]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x454j")
+
+[node name="gui_vbox" type="VBoxContainer" parent="." unique_id=2061603811]
+custom_minimum_size = Vector2(400, 30)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="file_name_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=1911301497]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="file_path_label" type="Label" parent="gui_vbox/file_name_hbox" unique_id=449419698]
+layout_mode = 2
+text = "Enter File Name:"
+
+[node name="file_name_entry" type="LineEdit" parent="gui_vbox/file_name_hbox" unique_id=734761447]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "file name"
+clear_button_enabled = true
+
+[node name="file_path_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=1652638696]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="file_path_label" type="Label" parent="gui_vbox/file_path_hbox" unique_id=2102719798]
+layout_mode = 2
+text = "Enter Save Location:"
+
+[node name="file_path_entry" type="LineEdit" parent="gui_vbox/file_path_hbox" unique_id=2077235439]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "filepath"
+clear_button_enabled = true
+
+[node name="write_button" type="Button" parent="gui_vbox/file_path_hbox" unique_id=332037359]
+layout_mode = 2
+text = "Write File"
+
+[node name="file_path_display" type="Label" parent="gui_vbox" unique_id=692766537]
+layout_mode = 2
+text = "Save File As:"
+
+[node name="loaded_text_vbox" type="VBoxContainer" parent="gui_vbox" unique_id=1725531642]
+layout_mode = 2
+
+[node name="write_text_label" type="Label" parent="gui_vbox/loaded_text_vbox" unique_id=1339029445]
+layout_mode = 2
+text = "Loaded File String:"
+
+[node name="write_string" type="TextEdit" parent="gui_vbox/loaded_text_vbox" unique_id=1753986324]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Text to be written as .json"
+
+[node name="exit_button" type="Button" parent="gui_vbox" unique_id=636003207]
+layout_mode = 2
+text = "Exit"
+
+[connection signal="text_changed" from="gui_vbox/file_name_hbox/file_name_entry" to="." method="_on_file_name_entry_text_changed"]
+[connection signal="text_changed" from="gui_vbox/file_path_hbox/file_path_entry" to="." method="_on_file_path_entry_text_changed"]
+[connection signal="pressed" from="gui_vbox/file_path_hbox/write_button" to="." method="_on_write_button_pressed"]
+[connection signal="text_changed" from="gui_vbox/loaded_text_vbox/write_string" to="." method="_on_write_string_text_changed"]
+[connection signal="pressed" from="gui_vbox/exit_button" to="." method="_on_exit_button_pressed"]

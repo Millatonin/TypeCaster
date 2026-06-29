@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c367klomqosoj"]
+
+[ext_resource type="Script" uid="uid://cs5o01avf64r4" path="res://gamefiles/keyboards/render/tc_keyboard.gd" id="1_uqdfw"]
+
+[node name="TCKeyboard" type="Node2D" unique_id=1142131674]
+script = ExtResource("1_uqdfw")
+
+[node name="keyboard_control" type="Control" parent="." unique_id=1142468305]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="keyboard_margin" type="MarginContainer" parent="keyboard_control" unique_id=610945506]
+layout_mode = 0
+
+[node name="keyboard_container" type="BoxContainer" parent="keyboard_control/keyboard_margin" unique_id=680094029]
+layout_mode = 2
+
+[node name="keyboard_rows" type="VBoxContainer" parent="keyboard_control/keyboard_margin/keyboard_container" unique_id=39181492]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="keyboard_control/keyboard_margin/keyboard_container/keyboard_rows" unique_id=607644819]
+layout_mode = 2

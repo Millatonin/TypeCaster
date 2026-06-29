@@ -1,6 +1,11 @@
+# This script controls the global keyboard input capture.
+# To do: continue testing of existing code
+# - brainstorm on how to make everything find the updated current input systems
+
 extends Window
 
-var last_pressed_key:int = 0
+# Initialize global variables to record live keyboard inputs
+var last_pressed_key: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

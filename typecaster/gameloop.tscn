@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cjqmd2664yj0p"]
 
 [ext_resource type="Script" uid="uid://bh60qumopmx1a" path="res://window.gd" id="1_4ofa8"]
+[ext_resource type="Script" uid="uid://dc2qdnj0k1vjl" path="res://keyboard_capture.gd" id="2_7dhf1"]
+[ext_resource type="Script" uid="uid://bdilnx0wlhyy0" path="res://menus/main_menu.gd" id="2_bpe6x"]
 
 [sub_resource type="TileSet" id="TileSet_tfr0m"]
 
@@ -9,26 +11,48 @@
 [node name="window" type="Node2D" parent="." unique_id=1863993291]
 script = ExtResource("1_4ofa8")
 
+[node name="main_menu" type="Control" parent="window" unique_id=424610928]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_bpe6x")
+
+[node name="MarginContainer" type="MarginContainer" parent="window/main_menu" unique_id=319254588]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="buttons" type="VBoxContainer" parent="window/main_menu/MarginContainer" unique_id=902646479]
+layout_mode = 2
+
+[node name="play" type="Button" parent="window/main_menu/MarginContainer/buttons" unique_id=2040629528]
+layout_mode = 2
+action_mode = 0
+text = "Play!"
+
+[node name="settings" type="Button" parent="window/main_menu/MarginContainer/buttons" unique_id=535540555]
+layout_mode = 2
+text = "Options"
+
+[node name="exit" type="Button" parent="window/main_menu/MarginContainer/buttons" unique_id=396743035]
+layout_mode = 2
+text = "Exit"
+
+[node name="secret_1" type="Button" parent="window/main_menu/MarginContainer/buttons" unique_id=1239722209]
+layout_mode = 2
+text = "Secret..."
+
 [node name="main_window" type="Window" parent="window" unique_id=1065244154]
 oversampling_override = 1.0
-title = "main_window"
-position = Vector2i(0, 36)
+title = "TypeCaster 0.0.1"
+position = Vector2i(276, 36)
 size = Vector2i(600, 600)
+script = ExtResource("2_7dhf1")
 
 [node name="window_tilemap" type="TileMapLayer" parent="window/main_window" unique_id=249072926]
 use_parent_material = true
 tile_set = SubResource("TileSet_tfr0m")
-
-[node name="base_canvas" type="CanvasLayer" parent="window/main_window" unique_id=1274632271]
-
-[node name="CanvasModulate" type="CanvasModulate" parent="window/main_window/base_canvas" unique_id=1128708994]
-color = Color(0, 0, 0, 1)
-
-[node name="DirectionalLight2D" type="DirectionalLight2D" parent="window/main_window/base_canvas" unique_id=328741371]
-shadow_enabled = true
-height = 0.8
-
-[node name="window_bg_image" type="Node2D" parent="window/main_window" unique_id=134342363]
 
 [node name="Keyboard" type="Node2D" parent="window" unique_id=1880186934]
 
@@ -45,3 +69,9 @@ offset_bottom = 600.0
 grow_horizontal = 2
 grow_vertical = 0
 color = Color(0.36862746, 0.02745098, 0.0627451, 1)
+
+[connection signal="pressed" from="window/main_menu/MarginContainer/buttons/play" to="window/main_menu" method="_on_play_pressed"]
+[connection signal="pressed" from="window/main_menu/MarginContainer/buttons/settings" to="window/main_menu" method="_on_settings_pressed"]
+[connection signal="pressed" from="window/main_menu/MarginContainer/buttons/exit" to="window" method="_on_exit_pressed"]
+[connection signal="pressed" from="window/main_menu/MarginContainer/buttons/exit" to="window/main_menu" method="_on_exit_pressed"]
+[connection signal="pressed" from="window/main_menu/MarginContainer/buttons/secret_1" to="window/main_menu" method="_on_secret_1_pressed"]

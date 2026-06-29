@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://boud50evt8w6g"]
+
+[ext_resource type="Script" uid="uid://bipfnmunlc1ct" path="res://gamefiles/keyboards/make_keyboard.gd" id="1_jtc66"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jtc66"]
+
+[node name="make_keyboard" type="Control" unique_id=1411510164]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_jtc66")
+
+[node name="gui_vbox" type="VBoxContainer" parent="." unique_id=389504673]
+custom_minimum_size = Vector2(840, 360)
+layout_mode = 0
+offset_right = 318.0
+offset_bottom = 253.0
+
+[node name="keyboard_name_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=993919093]
+layout_mode = 2
+
+[node name="keyboard_name_label" type="Label" parent="gui_vbox/keyboard_name_hbox" unique_id=625428591]
+layout_mode = 2
+text = "Enter Keyboard Name:     "
+
+[node name="keyboard_name_entry" type="LineEdit" parent="gui_vbox/keyboard_name_hbox" unique_id=815637667]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "i.e. 'default'"
+
+[node name="keyboard_configs_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=392345549]
+layout_mode = 2
+
+[node name="keyboard_texture_label" type="Label" parent="gui_vbox/keyboard_configs_hbox" unique_id=332547371]
+layout_mode = 2
+text = "Keyboard Texture Folder:       "
+
+[node name="keyboard_texture_entry" type="LineEdit" parent="gui_vbox/keyboard_configs_hbox" unique_id=755501207]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "drag or enter"
+
+[node name="key_array_vbox" type="VBoxContainer" parent="gui_vbox" unique_id=1496773832]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="key_array_hbox" type="HBoxContainer" parent="gui_vbox/key_array_vbox" unique_id=1753549373]
+layout_mode = 2
+
+[node name="key_array_label" type="Label" parent="gui_vbox/key_array_vbox/key_array_hbox" unique_id=239948087]
+layout_mode = 2
+tooltip_text = "Key Array Formatting:
+Base Key: The base key symbol i.e. \"2\"
+Shift Key: The symbol typed when holding shift i.e. \"@\"
+Key Size: The size of the key in standard units, i.e. \"1\"
+New Row: Use a blank line to separate rows."
+mouse_filter = 1
+text = "Set Key Array:     "
+
+[node name="key_array_file_path_entry" type="LineEdit" parent="gui_vbox/key_array_vbox/key_array_hbox" unique_id=49749600]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "drag or enter filepath"
+
+[node name="key_configs_entry" type="TextEdit" parent="gui_vbox/key_array_vbox" unique_id=1402404299]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Enter Formatted Key Array:
+i.e. \"2,@,1\""
+
+[node name="buttons_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=1994579735]
+layout_mode = 2
+alignment = 1
+
+[node name="save_keyboard" type="Button" parent="gui_vbox/buttons_hbox" unique_id=1543718701]
+layout_mode = 2
+text = "Save Keyboard"
+
+[node name="VSeparator2" type="VSeparator" parent="gui_vbox/buttons_hbox" unique_id=1576949111]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jtc66")
+
+[node name="preview_button" type="Button" parent="gui_vbox/buttons_hbox" unique_id=1493642369]
+layout_mode = 2
+text = "Update Preview"
+
+[node name="VSeparator" type="VSeparator" parent="gui_vbox/buttons_hbox" unique_id=390624965]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_jtc66")
+
+[node name="exit_button" type="Button" parent="gui_vbox/buttons_hbox" unique_id=776558723]
+layout_mode = 2
+text = "Exit"
+
+[node name="keyboard_preview_margin" type="MarginContainer" parent="gui_vbox" unique_id=1703557627]
+custom_minimum_size = Vector2(840, 280)
+layout_mode = 2
+size_flags_vertical = 3
+
+[connection signal="text_changed" from="gui_vbox/keyboard_name_hbox/keyboard_name_entry" to="." method="_on_keyboard_name_entry_text_changed"]
+[connection signal="text_changed" from="gui_vbox/keyboard_configs_hbox/keyboard_texture_entry" to="." method="_on_keyboard_configs_path_entry_text_changed"]
+[connection signal="text_changed" from="gui_vbox/key_array_vbox/key_array_hbox/key_array_file_path_entry" to="." method="_on_key_array_file_path_entry_text_changed"]
+[connection signal="text_changed" from="gui_vbox/key_array_vbox/key_configs_entry" to="." method="_on_key_configs_entry_text_changed"]
+[connection signal="pressed" from="gui_vbox/buttons_hbox/save_keyboard" to="." method="_on_save_keyboard_pressed"]
+[connection signal="pressed" from="gui_vbox/buttons_hbox/preview_button" to="." method="_on_preview_button_pressed"]
+[connection signal="pressed" from="gui_vbox/buttons_hbox/exit_button" to="." method="_on_exit_button_pressed"]

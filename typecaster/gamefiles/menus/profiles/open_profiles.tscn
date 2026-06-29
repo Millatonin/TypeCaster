@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cd24cikybwp5p"]
+
+[ext_resource type="Script" uid="uid://cvjkaqogteqe0" path="res://menus/profiles/open_profiles.gd" id="1_wuegg"]
+
+[node name="open_profiles" type="Node2D" unique_id=2052113363]
+script = ExtResource("1_wuegg")

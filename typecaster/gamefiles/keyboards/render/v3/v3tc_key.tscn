@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://csl8iruas1gpk"]
+
+[ext_resource type="Script" uid="uid://hgcem58i056g" path="res://gamefiles/keyboards/render/tc_key.gd" id="1_17dm0"]
+
+[node name="TCKey" type="Node2D" unique_id=607403021]
+script = ExtResource("1_17dm0")
+
+[node name="key_control" type="Control" parent="." unique_id=1945102047]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="button_margins" type="MarginContainer" parent="key_control" unique_id=1520811598]
+layout_mode = 0
+
+[node name="button_bounding_rect" type="TextureRect" parent="key_control/button_margins" unique_id=1508440817]
+layout_mode = 2
+
+[node name="key_margins" type="MarginContainer" parent="key_control" unique_id=2084672364]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 24.0
+offset_bottom = 22.0
+
+[node name="key_bounding_rect" type="TextureRect" parent="key_control/key_margins" unique_id=2006077005]
+layout_mode = 2
+
+[node name="key_shift_vbox" type="VBoxContainer" parent="key_control/key_margins/key_bounding_rect" unique_id=1691198045]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+size_flags_horizontal = 3
+
+[node name="key_shift_hbox" type="HBoxContainer" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox" unique_id=2015690502]
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="key_vbox" type="VBoxContainer" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox" unique_id=1780605]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="key_hbox" type="HBoxContainer" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox/key_vbox" unique_id=1277517198]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox/key_vbox/key_hbox" unique_id=1399600159]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox/key_vbox/key_hbox/TextureRect" unique_id=753000701]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+stretch_mode = 5
+
+[node name="shift_vbox" type="VBoxContainer" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox" unique_id=408415356]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="shift_hbox" type="HBoxContainer" parent="key_control/key_margins/key_bounding_rect/key_shift_vbox/key_shift_hbox/shift_vbox" unique_id=1819848732]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3

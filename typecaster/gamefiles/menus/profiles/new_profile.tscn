@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dia4buptods6e"]
+
+[ext_resource type="Script" uid="uid://b64agjlfcst8l" path="res://menus/profiles/new_profile.gd" id="1_ylfnt"]
+[ext_resource type="PackedScene" uid="uid://cd24cikybwp5p" path="res://menus/profiles/open_profiles.tscn" id="2_kded2"]
+[ext_resource type="PackedScene" uid="uid://cba01o5s3ss11" path="res://menus/profiles/save_profiles.tscn" id="2_plspr"]
+
+[node name="new_profile" type="Node2D" unique_id=580612848]
+
+[node name="new_profile" type="Control" parent="." unique_id=1440861940]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ylfnt")
+
+[node name="MarginContainer" type="MarginContainer" parent="new_profile" unique_id=599546122]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="new_profile_options" type="VBoxContainer" parent="new_profile/MarginContainer" unique_id=2007588034]
+layout_mode = 2
+
+[node name="add_profile" type="Button" parent="new_profile/MarginContainer/new_profile_options" unique_id=76478]
+layout_mode = 2
+text = "Save Profile"
+
+[node name="profile_name" type="LineEdit" parent="new_profile/MarginContainer/new_profile_options" unique_id=1280797099]
+layout_mode = 2
+placeholder_text = "Enter Name"
+
+[node name="back" type="Button" parent="new_profile/MarginContainer/new_profile_options" unique_id=494223438]
+layout_mode = 2
+text = "Back"
+
+[node name="open_profiles" parent="new_profile" unique_id=2052113363 instance=ExtResource("2_kded2")]
+
+[node name="save_profile" parent="new_profile" unique_id=1822686677 instance=ExtResource("2_plspr")]
+
+[connection signal="pressed" from="new_profile/MarginContainer/new_profile_options/add_profile" to="new_profile" method="_on_add_profile_pressed"]
+[connection signal="text_changed" from="new_profile/MarginContainer/new_profile_options/profile_name" to="new_profile" method="_on_profile_name_text_changed"]
+[connection signal="pressed" from="new_profile/MarginContainer/new_profile_options/back" to="new_profile" method="_on_back_pressed"]

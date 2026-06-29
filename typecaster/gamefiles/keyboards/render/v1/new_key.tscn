@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cv7bj1f85yq08"]
+
+[ext_resource type="Script" uid="uid://j681y8ru6oep" path="res://gamefiles/keyboards/render/v1/new_key.gd" id="1_d2y33"]
+
+[node name="new_key" type="Node2D" unique_id=592040516]
+
+[node name="key" type="Control" parent="." unique_id=1102481130]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_d2y33")
+
+[node name="key_margin" type="MarginContainer" parent="key" unique_id=712337487]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

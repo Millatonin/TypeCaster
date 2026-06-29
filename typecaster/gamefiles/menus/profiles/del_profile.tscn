@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://ca8f3krdmarc6"]
+
+[ext_resource type="Script" uid="uid://ctr6lfa2wn7ik" path="res://menus/profiles/del_profile.gd" id="1_eyx6r"]
+[ext_resource type="PackedScene" uid="uid://cba01o5s3ss11" path="res://menus/profiles/save_profiles.tscn" id="2_h2ew0"]
+[ext_resource type="PackedScene" uid="uid://cd24cikybwp5p" path="res://menus/profiles/open_profiles.tscn" id="3_xc20u"]
+
+[node name="del_profile" type="Node2D" unique_id=228195660]
+
+[node name="del_profile" type="Control" parent="." unique_id=2028904673]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_eyx6r")
+
+[node name="menu_wrapper" type="MarginContainer" parent="del_profile" unique_id=403487266]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="del_profile_options" type="VBoxContainer" parent="del_profile/menu_wrapper" unique_id=822668249]
+layout_mode = 2
+
+[node name="delete" type="Button" parent="del_profile/menu_wrapper/del_profile_options" unique_id=914843289]
+layout_mode = 2
+text = "Delete Profile"
+
+[node name="back" type="Button" parent="del_profile/menu_wrapper/del_profile_options" unique_id=961872113]
+layout_mode = 2
+text = "Back"
+
+[node name="open_profiles" parent="del_profile" unique_id=2052113363 instance=ExtResource("3_xc20u")]
+
+[node name="save_profiles" parent="del_profile" unique_id=1822686677 instance=ExtResource("2_h2ew0")]
+
+[connection signal="pressed" from="del_profile/menu_wrapper/del_profile_options/delete" to="del_profile" method="_on_delete_pressed"]
+[connection signal="pressed" from="del_profile/menu_wrapper/del_profile_options/back" to="del_profile" method="_on_back_pressed"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bkqi4kgsyspbm"]
+
+[ext_resource type="Script" uid="uid://d04tcoxmuyvck" path="res://gamefiles/generic_scenes/load_save_txt_file.gd" id="1_imfey"]
+
+[node name="LoadSaveTxtFile" type="Node2D" unique_id=697261737]
+script = ExtResource("1_imfey")

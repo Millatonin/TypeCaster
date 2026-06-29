@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bx7ajqba6m57d"]
+
+[ext_resource type="Script" uid="uid://c5duixtqre8nr" path="res://gamefiles/keyboards/render/v2/get_keyboard_layout.gd" id="1_0kccg"]
+[ext_resource type="PackedScene" uid="uid://dnptpamu8ynvf" path="res://gamefiles/keyboards/default/default_key_array.tscn" id="2_pj32n"]
+
+[node name="get_keyboard_layout" type="Node2D" unique_id=267200088]
+script = ExtResource("1_0kccg")
+
+[node name="default_key_array" parent="." unique_id=372373979 instance=ExtResource("2_pj32n")]

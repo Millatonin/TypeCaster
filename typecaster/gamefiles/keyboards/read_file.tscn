@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bo7taof1fenf5"]
+
+[ext_resource type="Script" uid="uid://d1l1c52tu5sqk" path="res://gamefiles/keyboards/read_file.gd" id="1_vjohy"]
+
+[node name="read_file" type="Control" unique_id=485899121]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vjohy")
+
+[node name="gui_vbox" type="VBoxContainer" parent="." unique_id=2061603811]
+custom_minimum_size = Vector2(400, 30)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="file_path_hbox" type="HBoxContainer" parent="gui_vbox" unique_id=1652638696]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="file_path_label" type="Label" parent="gui_vbox/file_path_hbox" unique_id=2102719798]
+layout_mode = 2
+text = "Enter File"
+
+[node name="file_path_entry" type="LineEdit" parent="gui_vbox/file_path_hbox" unique_id=2077235439]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "filepath"
+clear_button_enabled = true
+
+[node name="load_button" type="Button" parent="gui_vbox/file_path_hbox" unique_id=332037359]
+layout_mode = 2
+text = "Read File"
+
+[node name="file_path_display" type="Label" parent="gui_vbox" unique_id=692766537]
+layout_mode = 2
+
+[node name="loaded_text_vbox" type="VBoxContainer" parent="gui_vbox" unique_id=1725531642]
+layout_mode = 2
+
+[node name="loaded_text_label" type="Label" parent="gui_vbox/loaded_text_vbox" unique_id=1339029445]
+layout_mode = 2
+text = "Loaded File String:"
+
+[node name="loaded_string" type="TextEdit" parent="gui_vbox/loaded_text_vbox" unique_id=1753986324]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 3
+editable = false
+
+[node name="exit_button" type="Button" parent="gui_vbox" unique_id=1090359882]
+layout_mode = 2
+text = "Exit"
+
+[connection signal="text_changed" from="gui_vbox/file_path_hbox/file_path_entry" to="." method="_on_file_path_entry_text_changed"]
+[connection signal="pressed" from="gui_vbox/file_path_hbox/load_button" to="." method="_on_load_button_pressed"]
+[connection signal="pressed" from="gui_vbox/exit_button" to="." method="_on_exit_button_pressed"]

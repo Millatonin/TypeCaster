@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cfjdy0cyi0e5b"]
+
+[ext_resource type="Script" uid="uid://bxn0l5iocmq3b" path="res://gamefiles/keyboards/render/v1/keyboard_layout.gd" id="1_t5aba"]
+
+[node name="keyboard_layout" type="Node2D" unique_id=707545025]
+script = ExtResource("1_t5aba")

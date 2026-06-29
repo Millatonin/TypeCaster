@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bad8y04egrgb6"]
+
+[ext_resource type="Script" uid="uid://cdaejhcsxpdyj" path="res://gamefiles/keyboards/render/v3/load_keyboard_sprites.gd" id="1_l2t8p"]
+
+[node name="load_keyboard_sprites" type="Node2D" unique_id=1028061438]
+script = ExtResource("1_l2t8p")

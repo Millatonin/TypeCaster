@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c6kq8xd23aeio"]
+
+[ext_resource type="Script" uid="uid://by572k8n0cxnt" path="res://gamefiles/iterator/load_save_iterator.gd" id="1_ni702"]
+[ext_resource type="PackedScene" uid="uid://bkqi4kgsyspbm" path="res://gamefiles/generic_scenes/load_save_txt_file.tscn" id="2_266bc"]
+
+[node name="LoadSaveIterator" type="Node2D" unique_id=658613527]
+script = ExtResource("1_ni702")
+
+[node name="LoadSaveTxtFile" parent="." unique_id=697261737 instance=ExtResource("2_266bc")]

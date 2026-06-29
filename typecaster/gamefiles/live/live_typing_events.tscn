@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://clf75x2cr18vd"]
+
+[ext_resource type="Script" uid="uid://ki5rbrf16uqa" path="res://gamefiles/live/live_typing_events.gd" id="1_s1bc0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xufo2"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s1bc0"]
+
+[node name="live_typing_events" type="Control" unique_id=997811507]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s1bc0")
+
+[node name="ui_vbox" type="VBoxContainer" parent="." unique_id=1903429695]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="live_stats_hbox" type="HBoxContainer" parent="ui_vbox" unique_id=1001202053]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+
+[node name="wpm_vbox" type="VBoxContainer" parent="ui_vbox/live_stats_hbox" unique_id=962891849]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="wpm_label" type="Label" parent="ui_vbox/live_stats_hbox/wpm_vbox" unique_id=1764643414]
+layout_mode = 2
+text = "WPM"
+
+[node name="wpm_display" type="Label" parent="ui_vbox/live_stats_hbox/wpm_vbox" unique_id=78664731]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="wpm_pbar" type="ProgressBar" parent="ui_vbox/live_stats_hbox/wpm_vbox" unique_id=380407735]
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="ui_vbox/live_stats_hbox" unique_id=1997264471]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_xufo2")
+
+[node name="flow_vbox" type="VBoxContainer" parent="ui_vbox/live_stats_hbox" unique_id=896721031]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="flow_label" type="Label" parent="ui_vbox/live_stats_hbox/flow_vbox" unique_id=1243193412]
+layout_mode = 2
+text = "Flow"
+
+[node name="flow_display" type="Label" parent="ui_vbox/live_stats_hbox/flow_vbox" unique_id=1995576956]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="flow_pbar" type="ProgressBar" parent="ui_vbox/live_stats_hbox/flow_vbox" unique_id=1650666451]
+layout_mode = 2
+
+[node name="VSeparator2" type="VSeparator" parent="ui_vbox/live_stats_hbox" unique_id=835436863]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_s1bc0")
+
+[node name="accuracy_vbox" type="VBoxContainer" parent="ui_vbox/live_stats_hbox" unique_id=156616316]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="accu_label" type="Label" parent="ui_vbox/live_stats_hbox/accuracy_vbox" unique_id=1472216613]
+layout_mode = 2
+text = "Accuracy"
+
+[node name="accu_display" type="Label" parent="ui_vbox/live_stats_hbox/accuracy_vbox" unique_id=603231998]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="accu_pbar" type="ProgressBar" parent="ui_vbox/live_stats_hbox/accuracy_vbox" unique_id=865535638]
+layout_mode = 2
+
+[node name="live_key_vbox" type="HBoxContainer" parent="ui_vbox" unique_id=204620096]
+layout_mode = 2
+
+[node name="current_key" type="Label" parent="ui_vbox/live_key_vbox" unique_id=1713843007]
+layout_mode = 2
+text = "Current Key Presses: "
+
+[node name="current_key_display" type="Label" parent="ui_vbox/live_key_vbox" unique_id=2081191743]
+layout_mode = 2
+
+[node name="ctrl_hbox" type="HBoxContainer" parent="ui_vbox" unique_id=1682913800]
+layout_mode = 2
+
+[node name="ctrl_label" type="Label" parent="ui_vbox/ctrl_hbox" unique_id=1671100828]
+layout_mode = 2
+text = "Control Entry: "
+
+[node name="ctrl_display" type="Label" parent="ui_vbox/ctrl_hbox" unique_id=1209050574]
+layout_mode = 2

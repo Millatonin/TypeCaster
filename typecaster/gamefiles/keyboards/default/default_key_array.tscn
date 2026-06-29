@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dnptpamu8ynvf"]
+
+[ext_resource type="Script" uid="uid://dgk5bx5j8b6tl" path="res://gamefiles/keyboards/default/default_key_array.gd" id="1_so5lc"]
+
+[node name="default_key_array" type="Node2D" unique_id=372373979]
+script = ExtResource("1_so5lc")

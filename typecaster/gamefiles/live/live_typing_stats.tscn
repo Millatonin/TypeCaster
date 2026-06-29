@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bq27jjvivwpy3"]
+
+[ext_resource type="Script" uid="uid://42yjqcladxfm" path="res://live_typing_stats.gd" id="1_kcwqp"]
+
+[node name="live_typing_stats" type="Control" unique_id=1533046208]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kcwqp")

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c053xx6i47i8w"]
+
+[ext_resource type="Script" uid="uid://d04ru6mseo08r" path="res://key_animation.gd" id="1_acm8x"]
+
+[node name="tc_key_button" type="Node2D" unique_id=157230666]
+
+[node name="key_animation" type="Control" parent="." unique_id=604269675]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_acm8x")
+
+[node name="MarginContainer" type="MarginContainer" parent="key_animation" unique_id=1994413297]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

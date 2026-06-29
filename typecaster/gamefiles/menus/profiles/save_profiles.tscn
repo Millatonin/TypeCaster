@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cba01o5s3ss11"]
+
+[ext_resource type="Script" uid="uid://dqf7fkiik4tfa" path="res://menus/profiles/save_profiles.gd" id="1_k2ngh"]
+[ext_resource type="PackedScene" uid="uid://cd24cikybwp5p" path="res://menus/profiles/open_profiles.tscn" id="2_4k8f6"]
+
+[node name="save_profiles" type="Node2D" unique_id=1822686677]
+script = ExtResource("1_k2ngh")
+
+[node name="open_profiles" parent="." unique_id=2052113363 instance=ExtResource("2_4k8f6")]

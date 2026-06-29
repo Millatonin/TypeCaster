@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dh5yemmu72bl3"]
+
+[ext_resource type="Script" uid="uid://hgcem58i056g" path="res://gamefiles/keyboards/render/tc_key.gd" id="1_fpwa7"]
+
+[node name="tckey_control" type="Control" unique_id=472289074]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fpwa7")
+
+[node name="global_margin" type="MarginContainer" parent="." unique_id=1538115389]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="button_margins" type="MarginContainer" parent="global_margin" unique_id=1478086376]
+layout_mode = 2
+
+[node name="key button" type="TextureButton" parent="global_margin/button_margins" unique_id=347391929]
+layout_mode = 2
+
+[node name="key_margins" type="MarginContainer" parent="global_margin" unique_id=936614817]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="key_hbox" type="HBoxContainer" parent="global_margin/key_margins" unique_id=2032028550]
+layout_mode = 2
+alignment = 1
+
+[node name="key_char_vbox" type="VBoxContainer" parent="global_margin/key_margins/key_hbox" unique_id=36075822]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 2
+
+[node name="key_char_hbox" type="HBoxContainer" parent="global_margin/key_margins/key_hbox/key_char_vbox" unique_id=110998160]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 2
+
+[node name="key_shift_vbox" type="VBoxContainer" parent="global_margin/key_margins/key_hbox" unique_id=1842681229]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="key_shift_hbox" type="HBoxContainer" parent="global_margin/key_margins/key_hbox/key_shift_vbox" unique_id=1470659484]
+layout_mode = 2
+size_flags_vertical = 3
+
+[connection signal="pressed" from="global_margin/button_margins/key button" to="." method="_on_key_button_pressed"]

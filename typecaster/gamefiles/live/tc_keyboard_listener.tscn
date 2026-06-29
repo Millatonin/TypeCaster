@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dm30evfvukp4r"]
+
+[ext_resource type="Script" uid="uid://bvgm8mrktxc0l" path="res://gamefiles/live/tc_keyboard_listener.gd" id="1_we36y"]
+
+[node name="tc_keyboard_listener" type="Control" unique_id=247089431]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_we36y")
+
+[node name="session_timer" type="Timer" parent="." unique_id=663772538]
+autostart = true
+
+[connection signal="timeout" from="session_timer" to="." method="_on_session_timer_timeout"]

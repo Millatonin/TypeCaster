@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://chf8wcnfag8h8"]
+
+[ext_resource type="PackedScene" uid="uid://cfjdy0cyi0e5b" path="res://gamefiles/keyboards/render/v1/keyboard_layout.tscn" id="1_r87kg"]
+[ext_resource type="Script" uid="uid://2y5vy0dkdjwq" path="res://gamefiles/keyboards/render/v1/new_keyboard.gd" id="2_r87kg"]
+
+[node name="new_keyboard" type="Node2D" unique_id=1119503007]
+
+[node name="keyboard_layout" parent="." unique_id=707545025 instance=ExtResource("1_r87kg")]
+script = null
+
+[node name="keyboard_control" type="Control" parent="." unique_id=360907068]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_r87kg")
+
+[node name="keyboard_margin" type="MarginContainer" parent="keyboard_control" unique_id=167629970]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="key_rows" type="VBoxContainer" parent="keyboard_control/keyboard_margin" unique_id=626123794]
+layout_mode = 2

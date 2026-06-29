@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dijmse11voacc"]
+
+[ext_resource type="Script" uid="uid://curimaelqx6l7" path="res://menus/profiles/profiles_menu.gd" id="1_7ls7d"]
+[ext_resource type="PackedScene" uid="uid://cd24cikybwp5p" path="res://menus/profiles/open_profiles.tscn" id="2_q5g42"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q5g42"]
+
+[node name="profile_menu" type="Node2D" unique_id=29811225]
+
+[node name="menu" type="Control" parent="." unique_id=520258600]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_7ls7d")
+
+[node name="MarginContainer" type="MarginContainer" parent="menu" unique_id=1981353246]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="profile_options" type="VBoxContainer" parent="menu/MarginContainer" unique_id=558035635]
+layout_mode = 2
+
+[node name="new_profile" type="Button" parent="menu/MarginContainer/profile_options" unique_id=1192977412]
+layout_mode = 2
+text = "New Profile"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="menu/MarginContainer/profile_options/new_profile" unique_id=21252632]
+sprite_frames = SubResource("SpriteFrames_q5g42")
+
+[node name="del_profile" type="Button" parent="menu/MarginContainer/profile_options" unique_id=1727368078]
+layout_mode = 2
+text = "Delete Profile"
+
+[node name="back" type="Button" parent="menu/MarginContainer/profile_options" unique_id=1286439688]
+layout_mode = 2
+text = "Back"
+
+[node name="open_profiles" parent="menu" unique_id=2052113363 instance=ExtResource("2_q5g42")]
+
+[connection signal="pressed" from="menu/MarginContainer/profile_options/new_profile" to="menu" method="_on_new_profile_pressed"]
+[connection signal="pressed" from="menu/MarginContainer/profile_options/del_profile" to="menu" method="_on_del_profile_pressed"]
+[connection signal="pressed" from="menu/MarginContainer/profile_options/back" to="menu" method="_on_back_pressed"]

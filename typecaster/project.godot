@@ -11,13 +11,34 @@ config_version=5
 [application]
 
 config/name="TypeCaster"
+config/description="The Magic of Typing!"
+config/version="0.0.0"
 run/main_scene="uid://cjqmd2664yj0p"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="typecaster"
 config/features=PackedStringArray("4.6", "GL Compatibility")
+run/max_fps=240
 config/icon="res://icon.svg"
+
+[debug]
+
+gdscript/warnings/untyped_declaration=1
+gdscript/warnings/inferred_declaration=1
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=360
+window/size/initial_position_type=3
+window/size/always_on_top=true
+window/size/window_width_override=720
+window/size/window_height_override=360
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/py4godot/plugin.cfg")
+enabled=PackedStringArray()
 
 [input]
 
@@ -33,6 +54,9 @@ command_start={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true

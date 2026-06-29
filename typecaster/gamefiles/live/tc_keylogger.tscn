@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://lyep6doeovoy"]
+
+[ext_resource type="Script" uid="uid://uk8nppaajao0" path="res://gamefiles/live/tc_keylogger.gd" id="1_rlbln"]
+
+[node name="tc_keylogger" type="Control" unique_id=1077283276]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rlbln")
+
+[node name="session_timer" type="Timer" parent="." unique_id=542272188]
+
+[node name="label_vbox" type="VBoxContainer" parent="." unique_id=1746516463]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="label_vbox" unique_id=1756858548]
+layout_mode = 2
+
+[node name="wpm_title" type="Label" parent="label_vbox/HBoxContainer" unique_id=726341954]
+layout_mode = 2
+text = "WPM:"
+
+[node name="wpm_label" type="Label" parent="label_vbox/HBoxContainer" unique_id=1074208564]
+layout_mode = 2
+
+[node name="flow_title" type="Label" parent="label_vbox/HBoxContainer" unique_id=2060554717]
+layout_mode = 2
+text = "Flow:"
+
+[node name="wpm_label2" type="Label" parent="label_vbox/HBoxContainer" unique_id=44731985]
+layout_mode = 2
+
+[node name="wpm_title3" type="Label" parent="label_vbox/HBoxContainer" unique_id=1598738842]
+layout_mode = 2
+text = "Accuracy:"
+
+[node name="wpm_label3" type="Label" parent="label_vbox/HBoxContainer" unique_id=1009827338]
+layout_mode = 2
+
+[node name="word_title" type="Label" parent="label_vbox" unique_id=417225822]
+layout_mode = 2
+text = "Current Word Buffer:"
+
+[node name="word_label" type="Label" parent="label_vbox" unique_id=1839747309]
+layout_mode = 2
+
+[node name="phrase_title" type="Label" parent="label_vbox" unique_id=371906518]
+layout_mode = 2
+text = "Current Phrase Buffer:"
+
+[node name="phrase_label" type="Label" parent="label_vbox" unique_id=483864256]
+layout_mode = 2
+
+[node name="paragraph_title" type="Label" parent="label_vbox" unique_id=1407389189]
+layout_mode = 2
+text = "Current Paragraph Buffer:"
+
+[node name="paragraph_label" type="Label" parent="label_vbox" unique_id=35361027]
+layout_mode = 2
+
+[node name="control_title" type="Label" parent="label_vbox" unique_id=1157079711]
+layout_mode = 2
+text = "Current Control Buffer:"
+
+[node name="control_label" type="Label" parent="label_vbox" unique_id=1651437708]
+layout_mode = 2
+
+[node name="control_history_title" type="Label" parent="label_vbox" unique_id=1014226231]
+layout_mode = 2
+text = "Control History:"
+
+[node name="control_history_label" type="Label" parent="label_vbox" unique_id=343376135]
+layout_mode = 2
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
+[connection signal="timeout" from="session_timer" to="." method="_on_session_timer_timeout"]
